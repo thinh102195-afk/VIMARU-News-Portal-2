@@ -1,0 +1,17 @@
+{
+  "name": "vimaru-news-backend",
+  "version": "1.0.0",
+  "description": "Backend REST API service - VIMARU News Portal",
+  "type": "module",
+  "main": "src/app2.js",
+  "scripts": {
+    "start": "node src/app2.js",
+    "dev": "node --watch src/app2.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
